@@ -1,4 +1,4 @@
-# Local-First Quality Asset Factory — Master Catalog (25 Verified 100/100 Tools)
+# ZeroDep 100/100 — Master Catalog (25 Verified 100/100 Tools)
 
 ## Kit_1_macOS_Forensics_and_Security_Suite.zip (5 Tools)
 - `001_apfs_snapshot_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
