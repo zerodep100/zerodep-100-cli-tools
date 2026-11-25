@@ -1,0 +1,13 @@
+{
+  "asset_id": "001",
+  "title": "APFS Local Snapshot & Clone Space Auditor",
+  "generated_at_utc": "2026-11-22T21:55:44Z",
+  "quality_score": 100,
+  "zero_egress_verified": true,
+  "sha256_checksums": {
+    "apfs_snapshot_auditor.py": "e3a350fcced1432f2105c3c7b28cdecbf460ac63e1fdbf498fe61bdc7340b156",
+    "test_apfs_snapshot_auditor.py": "2b4aca3928bbbcebcfb8f2a343513b14a9a9759f8c2163758ceb9ff2a05e41b3",
+    "README.md": "5d26f3ff95efdb01da10a2202739aec45b14539ae7c9f8b7e2e2cde37ba8422b",
+    "QUALITY_REPORT.json": "a76f0d1a6e6bb6e10fa765f1cc8efcd4d3248f835c48da2ea6f9d1c109bd9fbf"
+  }
+}

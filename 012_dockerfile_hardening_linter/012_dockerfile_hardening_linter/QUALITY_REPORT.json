@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "score": 100,
+  "reasons": [
+    "AST_PARSE_PASS (+25)",
+    "ZERO_EGRESS_AST_SANDBOX_PASS (+30)",
+    "COMMERCIAL_DOCS_PASS (+15)",
+    "UNITTEST_EXECUTION_PASS (14/14 +30)"
+  ]
+}

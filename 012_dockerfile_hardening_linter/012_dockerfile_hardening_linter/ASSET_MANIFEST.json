@@ -1,0 +1,13 @@
+{
+  "asset_id": "012",
+  "title": "Offline Dockerfile & Compose Security Hardening Linter",
+  "generated_at_utc": "2026-11-24T00:57:26Z",
+  "quality_score": 100,
+  "zero_egress_verified": true,
+  "sha256_checksums": {
+    "dockerfile_hardening_linter.py": "9051c9f79a8216d4b40ca8b1a34518dfa12f065ee350a38980cdbbfe3d9cbdbd",
+    "test_dockerfile_hardening_linter.py": "583b04481f7860e8dee5fc8bbece8b2519c84eda3c92bbd6d7430ea4ea981892",
+    "README.md": "3458132675ab014a33a32c2b3a7862391bedcb2599a88b18c9d90ec865c1c757",
+    "QUALITY_REPORT.json": "d0aae5aed72ada9a861b0b53f2b299825b4f9520179a228f3616eaf974d0d141"
+  }
+}
