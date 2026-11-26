@@ -1,4 +1,4 @@
-# ZeroDep 100/100 — Master Catalog (25 Verified 100/100 Tools)
+# ZeroDep 100/100 — Master Catalog (29 Verified 100/100 Tools)
 
 ## Kit_1_macOS_Forensics_and_Security_Suite.zip (5 Tools)
 - `001_apfs_snapshot_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
@@ -36,3 +36,9 @@
 - `036_http_har_waterfall_latency_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
 
 **Total Verified Commercial Assets:** 25
+
+## Kit_6_Runtime_Security_Token_and_Data_Governance_Suite.zip (4 Tools)
+- `039_jwt_offline_token_inspector.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `040_nginx_log_ip_rate_burst_profiler.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `043_json_ndjson_pii_masking_filter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `045_csv_schema_contract_drift_validator.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
