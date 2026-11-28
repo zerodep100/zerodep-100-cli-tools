@@ -1,4 +1,4 @@
-# ZeroDep 100/100 — Master Catalog (29 Verified 100/100 Tools)
+# ZeroDep 100/100 — Master Catalog (51 Verified 100/100 Tools — Vol. 1 Core 30 + Vol. 2 Kits 7-10 + Monthly Drop #1)
 
 ## Kit_1_macOS_Forensics_and_Security_Suite.zip (5 Tools)
 - `001_apfs_snapshot_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
@@ -42,3 +42,34 @@
 - `040_nginx_log_ip_rate_burst_profiler.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
 - `043_json_ndjson_pii_masking_filter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
 - `045_csv_schema_contract_drift_validator.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+
+## Kit_7_Local_AI_and_Prompt_Governance_Suite.zip (5 Tools — Vol. 2)
+- `028_sqlite_fts5_offline_doc_indexer.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `059_ndjson_webhook_payload_replay_differ.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `061_mcp_server_config_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `063_jsonl_finetune_dataset_linter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `075_csv_pii_compliance_redactor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+
+## Kit_8_macOS_System_Firewall_and_Persistence_Suite.zip (5 Tools — Vol. 2)
+- `024_macos_hosts_dns_resolver_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `044_macos_pf_firewall_rule_linter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `056_macos_hosts_dns_override_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `057_macos_brewfile_drift_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `071_macos_launchd_persistence_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+
+## Kit_9_Cloud_Container_and_CICD_Security_Suite.zip (5 Tools — Vol. 2)
+- `006_git_history_secret_auditor.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `051_github_actions_workflow_security_linter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `053_terraform_hcl_secret_public_cidr_scanner.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `067_dockerfile_hardening_linter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `070_csp_security_headers_linter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+
+## Kit_10_Config_Drift_Secrets_and_Release_Hygiene_Suite.zip (5 Tools — Vol. 2)
+- `016_env_dotenv_drift_reconciler.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `018_cron_systemd_schedule_linter.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `021_markdown_changelog_semver_validator.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `022_ini_toml_config_drift_differ.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+- `068_dotenv_secret_drift_comparator.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
+
+## Monthly_Drop_01_GGUF_Header_Metadata_Inspector.zip (1 Tool — $0+ PWYW Teaser)
+- `062_gguf_header_metadata_inspector.zip` — Verified 100/100 (Zero-Egress Python 3.12 Stdlib)
