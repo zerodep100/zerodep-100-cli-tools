@@ -9,5 +9,6 @@ Two production-grade, zero-dependency Python 3.12+ CLI utilities from our **100-
 
 Get the **Complete 100-Tool Mega-Bundle**, **Vol. 1 & Vol. 2 Suites**, individual **5-Tool Suites**, and **Free/PWYW Monthly Drops** at:
 
-- **Storefront:** https://gumroad.com **Full Catalog:** See `MASTER_CATALOG.md`
+- **Storefront:** https://zerodep100.gumroad.com
+- **Full Catalog:** See `MASTER_CATALOG.md`
 - **Support & Licensing:** zerodep100@proton.me
