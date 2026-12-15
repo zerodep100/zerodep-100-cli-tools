@@ -141,5 +141,5 @@
 To preserve original ECDSA-P256 Gold Seal signatures and SHA-256 checksums without altering sealed archives, two catalog slots remain untouched duplicates: 012 and 067 in Vol. 1; 192 and 357 in Vol. 2. Volume 3 is 100% unique.
 
 Every buyer of a Vol. 1 or Vol. 2 kit containing an overlapping slot automatically receives:
-1. Two Vault-Exclusive Bonus Tools from TERMINALLIILL v3.0 (unlisted standalone utilities delivered free with your receipt).
+1. Two Vault-Exclusive Bonus Tools (unlisted standalone utilities delivered free with your receipt).
 2. 30% Off Next Purchase (discount code GOLDSEAL30 — valid on Volume 3 or any bundle).
